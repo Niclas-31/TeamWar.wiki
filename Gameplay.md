@@ -1,1 +1,3 @@
+## Gameplay
+
 [Teams](Teams)
