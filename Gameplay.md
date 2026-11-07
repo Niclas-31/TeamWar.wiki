@@ -1,1 +1,1 @@
-[[text](https://github.com/Niclas-31/TeamWar/wiki/Gameplay)](url)
+[text](https://github.com/Niclas-31/TeamWar/wiki/Gameplay)
