@@ -1,1 +1,1 @@
-Hi
+[text](url)https://github.com/Niclas-31/TeamWar/wiki/Gameplay/Teams
