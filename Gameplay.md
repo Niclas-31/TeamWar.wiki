@@ -1,3 +1,3 @@
-### Teams
+### Gameplay
 
 [Teams](Teams)
