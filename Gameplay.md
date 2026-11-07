@@ -1,3 +1,3 @@
-## Teams
+### Teams
 
 [Teams](Teams)
