@@ -1,15 +1,18 @@
 # 👥 Teams
 
-Teams are a central part of TeamWar. Players work together as a team and compete against the other teams.
+Teams are a central part of TeamWar. Players work together as a team and compete against opposing teams.
 
 ## 👥 Team Size
 
 A team can consist of a maximum of **5 players**.
 
-This means that each team can have:
+This means that a team can have up to 5 members.
 
-- Minimum: 1 player
-- Maximum: 5 players
+## 🎨 Team Colors
+
+Each team has its own color.
+
+The team name is used to determine the team's color. This color is displayed in places such as the **chat** and **player list (Tab List)**.
 
 ## 🤝 Team Members
 
