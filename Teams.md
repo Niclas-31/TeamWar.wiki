@@ -1,7 +1,42 @@
-In this project, you do not fight alone as you would on standard PvP servers; instead, you fight as part of a team. 
+# 👥 Teams
 
-Each team can consist of up to 5 people. 
+Teams are a central part of TeamWar. Players work together as a team and compete against the other teams.
 
-Currently, there are the Blue Team, the Red Team, the Yellow Team, and the Green Team. 
+## 👥 Team Size
 
-There is no friendly fire within a team.
+A team can consist of a maximum of **5 players**.
+
+This means that each team can have:
+
+- Minimum: 1 player
+- Maximum: 5 players
+
+## 🤝 Team Members
+
+Players on the same team are considered teammates.
+
+Team members work together during the game and share the same team.
+
+## ⚔️ Friendly Fire
+
+Friendly Fire determines whether team members can damage each other.
+
+In TeamWar, Friendly Fire is **disabled**. Players cannot directly damage members of their own team.
+
+## 🆚 Enemy Teams
+
+Players from opposing teams are enemies.
+
+Damage between opposing teams is allowed and forms an important part of the PvP gameplay.
+
+## 📊 Teams and Other Systems
+
+The team system is used by several other TeamWar systems, including:
+
+- PvP
+- Beds
+- Scoreboard
+- Classes
+- Upgrades
+- Economy
+- Events
