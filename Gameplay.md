@@ -1,3 +1,4 @@
 ## Gameplay
 
-[Teams](Gameplay/Teams)
+[Teams](Teams)
+[Islands](Islands)
