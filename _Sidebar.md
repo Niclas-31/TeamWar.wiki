@@ -1,26 +1,30 @@
-# TeamWar Wiki
+# ⚔️ TeamWar Wiki
 
-- [Home](Home)
+- [🏠 Home](Home)
 
-## Gameplay
+## 🎮 Gameplay
 
-- [Teams](Teams)
-- [Classes](Classes)
-- [Upgrades](Upgrades)
-- [Economy](Economy)
-- [Beds](Beds)
-- [Border](Border)
-- [Events](Events)
-- [Bosses](Bosses)
+- [👥 Teams](Teams)
+- [🧙 Classes](Classes)
+- [⬆️ Upgrades](Upgrades)
+- [💰 Economy](Economy)
+- [🛏️ Beds](Beds)
+- [🔴 Border](Border)
+- [🎉 Events](Events)
+- [👹 Bosses](Bosses)
 
-## World
+## 🌍 World
 
-- [World](World)
+- [🏝️ Islands](World)
+- [🌎 World Generation](World-Generation)
 
-## Development
+## 🛠️ Development
 
-- [Development](Development)
+- [💻 Development](Development)
+- [🏗️ Architecture](Architecture)
+- [📡 Networking](Networking)
+- [⚙️ Managers](Managers)
 
-## Project
+## 📋 Project
 
-- [Roadmap](Roadmap)
+- [🗺️ Roadmap](Roadmap)
