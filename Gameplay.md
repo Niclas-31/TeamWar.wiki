@@ -1,3 +1,3 @@
 ## Gameplay
 
-[Teams](Teams)
+[Teams](Gameplay/Teams)
